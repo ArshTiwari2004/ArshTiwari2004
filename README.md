@@ -4,6 +4,8 @@
   <img width="49%" src="https://streak-stats.demolab.com?user=ArshTiwari2004&theme=dark&hide_border=true" alt="GitHub Streak" />
 </div>
 
+beyond code, i create content and share insights across platforms. [check out all my content here→](https://linktr.ee/corelogic)
+
 ## if you're here, you're probably looking for my work
 
 - [**ApplyStack**](https://applystack.arshtiwari.in): a full-stack job application tracker built to manage applications, tasks, and follow-ups across the entire hiring lifecycle. Features Redis caching, RabbitMQ-powered email delivery, PDF exports, and Docker-based setup.
